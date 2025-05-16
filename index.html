@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discord Verification</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="verification-box">
+            <h1>Discord Verification</h1>
+            <div id="instructions">
+                <p>1. Join our Discord server if you haven't already</p>
+                <p>2. Type <code>!verify</code> in any channel</p>
+                <p>3. Enter the verification code below</p>
+            </div>
+            <div class="input-group">
+                <input type="text" id="codeInput" placeholder="Enter verification code" maxlength="6">
+                <button id="verifyBtn" class="verify-button">Verify Account</button>
+            </div>
+            <p id="status" class="status"></p>
+            <div class="discord-join">
+                <p>Haven't joined our Discord server yet?</p>
+                <a href="https://discord.gg/wjQ5bbNC" target="_blank" class="discord-button">Join Server</a>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
