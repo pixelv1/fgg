@@ -2,30 +2,260 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Discord Verification</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NeonX — Cyber‑grade toolkit</title>
+    <meta name="description" content="A sleek cyber-themed landing page with glowing accents, fast performance, and responsive design.">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta name="theme-color" content="#00F5FF">
+    <meta property="og:title" content="NeonX — Cyber‑grade toolkit">
+    <meta property="og:description" content="Sleek, secure, and fast.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="/">
+    <meta property="og:image" content="/favicon.svg">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <div class="verification-box">
-            <h1>Discord Verification</h1>
-            <div id="instructions">
-                <p>1. Join our Discord server if you haven't already</p>
-                <p>2. Type <code>!verify</code> in any channel</p>
-                <p>3. Enter the verification code below</p>
-            </div>
-            <div class="input-group">
-                <input type="text" id="codeInput" placeholder="Enter verification code" maxlength="6">
-                <button id="verifyBtn" class="verify-button">Verify Account</button>
-            </div>
-            <p id="status" class="status"></p>
-            <div class="discord-join">
-                <p>Haven't joined our Discord server yet?</p>
-                <a href="https://discord.gg/wjQ5bbNC" target="_blank" class="discord-button">Join Server</a>
+    <header class="site-header" data-header>
+        <div class="container nav">
+            <a href="#" class="brand" aria-label="NeonX home">
+                <svg class="logo-svg" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#00F5FF"/>
+                            <stop offset="100%" stop-color="#9B5CFF"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M4 4l16 16M20 4L4 20" stroke="url(#g)" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                <span class="brand-name">NeonX</span>
+            </a>
+            <nav class="nav-links" data-nav>
+                <a href="#features">Features</a>
+                <a href="#products">Products</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+            <div class="nav-cta">
+                <a class="btn btn-primary" href="#pricing">Get Started</a>
+                <button class="menu-toggle" data-menu-toggle aria-label="Toggle menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
             </div>
         </div>
-    </div>
+    </header>
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-bg" aria-hidden="true">
+                <div class="grid"></div>
+                <div class="orb orb-cyan"></div>
+                <div class="orb orb-purple"></div>
+            </div>
+            <div class="container hero-inner">
+                <div class="eyebrow">Secure. Fast. Modern.</div>
+                <h1>Powerful tools with a neon edge</h1>
+                <p class="subhead">Deliver a polished, cyber aesthetic built for performance and clarity.</p>
+                <div class="cta">
+                    <a class="btn btn-primary glow" href="#pricing">Download</a>
+                    <a class="btn btn-ghost" href="#features">Explore features</a>
+                </div>
+                <div class="stats">
+                    <span>10k+ users</span>
+                    <span class="dot"></span>
+                    <span>99.9% uptime</span>
+                    <span class="dot"></span>
+                    <span>24/7 support</span>
+                </div>
+            </div>
+        </section>
+        <section class="features" id="features">
+            <div class="container section-header">
+                <h2>Built for performance</h2>
+                <p>Everything you need to launch with confidence.</p>
+            </div>
+            <div class="container features-grid">
+                <article class="card">
+                    <div class="icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l7 4v5c0 5-3.5 9-7 11-3.5-2-7-6-7-11V6l7-4z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+                    </div>
+                    <h3>Advanced protection</h3>
+                    <p>Hardened against tampering with proactive monitoring.</p>
+                </article>
+                <article class="card">
+                    <div class="icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3l-1 7h5l-6 11 1-7H7l6-11z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+                    </div>
+                    <h3>Blazing fast</h3>
+                    <p>Zero‑lag experience with optimized assets and layouts.</p>
+                </article>
+                <article class="card">
+                    <div class="icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>Modular</h3>
+                    <p>Compose only what you need using a modular toolkit.</p>
+                </article>
+                <article class="card">
+                    <div class="icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6h4l1 4h4l-3 3 1 4-4-2-4 2 1-4-3-3h4l1-4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3>One‑click setup</h3>
+                    <p>Start in minutes with a guided onboarding flow.</p>
+                </article>
+                <article class="card">
+                    <div class="icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 18 0A9 9 0 0 0 3 12zm9-6v12m6-6H6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>Global CDN</h3>
+                    <p>Edge delivery for instant loads worldwide.</p>
+                </article>
+                <article class="card">
+                    <div class="icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8a7 7 0 0 1 14 0v5a4 4 0 0 1-4 4h-2l-4 3v-3H9a4 4 0 0 1-4-4V8z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+                    </div>
+                    <h3>24/7 support</h3>
+                    <p>Always‑on help from a dedicated team.</p>
+                </article>
+            </div>
+        </section>
+        <section class="products" id="products">
+            <div class="container section-header">
+                <h2>Product lineup</h2>
+                <p>Purpose‑built modules ready to deploy.</p>
+            </div>
+            <div class="container cards-grid">
+                <article class="card product">
+                    <h3>Stealth Engine</h3>
+                    <p>Low footprint runtime with adaptive telemetry.</p>
+                    <a href="#pricing" class="btn btn-secondary">Learn more</a>
+                </article>
+                <article class="card product">
+                    <h3>Overlay Suite</h3>
+                    <p>Customizable HUD components with neon styling.</p>
+                    <a href="#pricing" class="btn btn-secondary">Learn more</a>
+                </article>
+                <article class="card product">
+                    <h3>Control Center</h3>
+                    <p>Unified dashboard to manage all components.</p>
+                    <a href="#pricing" class="btn btn-secondary">Learn more</a>
+                </article>
+            </div>
+        </section>
+        <section class="reviews" id="reviews">
+            <div class="container section-header">
+                <h2>What users say</h2>
+                <p>Rated 4.9/5 by our community.</p>
+            </div>
+            <div class="container reviews-grid">
+                <figure class="review">
+                    <div class="stars" aria-label="5 stars">★★★★★</div>
+                    <blockquote>Everything feels premium. Smooth, fast, and reliable.</blockquote>
+                    <figcaption>Alex • Creator</figcaption>
+                </figure>
+                <figure class="review">
+                    <div class="stars" aria-label="5 stars">★★★★★</div>
+                    <blockquote>The design is beautiful and the setup took minutes.</blockquote>
+                    <figcaption>Riley • Developer</figcaption>
+                </figure>
+                <figure class="review">
+                    <div class="stars" aria-label="5 stars">★★★★★</div>
+                    <blockquote>Support is instant and the docs are clear.</blockquote>
+                    <figcaption>Sam • Designer</figcaption>
+                </figure>
+            </div>
+        </section>
+        <section class="pricing" id="pricing">
+            <div class="container section-header">
+                <h2>Simple pricing</h2>
+                <p>Transparent options for every stage.</p>
+            </div>
+            <div class="container pricing-grid">
+                <article class="card price">
+                    <h3>Starter</h3>
+                    <p class="price-value"><span>$</span>9<span>/mo</span></p>
+                    <ul>
+                        <li>Basic modules</li>
+                        <li>Community support</li>
+                        <li>Regular updates</li>
+                    </ul>
+                    <a class="btn btn-primary">Choose Starter</a>
+                </article>
+                <article class="card price price--highlight">
+                    <h3>Pro</h3>
+                    <p class="price-value"><span>$</span>19<span>/mo</span></p>
+                    <ul>
+                        <li>All modules</li>
+                        <li>Priority support</li>
+                        <li>Advanced settings</li>
+                    </ul>
+                    <a class="btn btn-primary glow">Choose Pro</a>
+                </article>
+                <article class="card price">
+                    <h3>Elite</h3>
+                    <p class="price-value"><span>$</span>39<span>/mo</span></p>
+                    <ul>
+                        <li>Everything in Pro</li>
+                        <li>Dedicated manager</li>
+                        <li>Early access</li>
+                    </ul>
+                    <a class="btn btn-primary">Choose Elite</a>
+                </article>
+            </div>
+        </section>
+        <section class="faq" id="faq">
+            <div class="container section-header">
+                <h2>Frequently asked questions</h2>
+                <p>Answers to common questions.</p>
+            </div>
+            <div class="container faq-list">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>How do I get started?</span>
+                        <svg class="chev" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </button>
+                    <div class="faq-answer" hidden>
+                        <p>Choose a plan, download the app, and follow the guided setup.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Can I cancel anytime?</span>
+                        <svg class="chev" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </button>
+                    <div class="faq-answer" hidden>
+                        <p>Yes, cancellations are immediate and you will not be charged again.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Do you offer support?</span>
+                        <svg class="chev" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </button>
+                    <div class="faq-answer" hidden>
+                        <p>Our team is available 24/7 through chat and email.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a href="#" class="brand">
+                <svg class="logo-svg" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                <span class="brand-name">NeonX</span>
+            </a>
+            <nav class="footer-links">
+                <a href="#features">Features</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#faq">FAQ</a>
+                <a href="#" rel="nofollow">Terms</a>
+                <a href="#" rel="nofollow">Privacy</a>
+            </nav>
+            <p class="copyright">© 2025 NeonX. All rights reserved.</p>
+        </div>
+    </footer>
     <script src="script.js"></script>
 </body>
 </html>

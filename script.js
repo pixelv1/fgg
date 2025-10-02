@@ -1,66 +1,57 @@
 document.addEventListener('DOMContentLoaded', () => {
-    const verifyBtn = document.getElementById('verifyBtn');
-    const codeInput = document.getElementById('codeInput');
-    const statusElement = document.getElementById('status');
+    const header = document.querySelector('[data-header]');
+    const menuToggle = document.querySelector('[data-menu-toggle]');
+    const nav = document.querySelector('[data-nav]');
 
-    // Format code input to uppercase
-    codeInput.addEventListener('input', (e) => {
-        e.target.value = e.target.value.toUpperCase();
-    });
-
-    verifyBtn.addEventListener('click', async () => {
-        try {
-            const userId = getUserIdFromURL();
-            const code = codeInput.value.trim();
-
-            if (userId === 'unknown') {
-                throw new Error('No user ID provided');
-            }
-
-            if (!code) {
-                throw new Error('Please enter your verification code');
-            }
-
-            statusElement.textContent = 'Verifying...';
-            statusElement.className = 'status';
-            verifyBtn.disabled = true;
-            codeInput.disabled = true;
-
-            const response = await fetch('https://your-bot-name.your-username.repl.co/api/verify', {
-                method: 'POST',
-                headers: {
-                    'Content-Type': 'application/json',
-                },
-                body: JSON.stringify({
-                    userId,
-                    code
-                })
-            });
-
-            let data;
-            try {
-                data = await response.json();
-            } catch (e) {
-                throw new Error('Invalid response from server');
-            }
-
-            if (data.success) {
-                statusElement.textContent = '✅ Verification successful! You can now close this page.';
-                statusElement.className = 'status success';
-                verifyBtn.style.display = 'none';
-            } else {
-                throw new Error(data.error || 'Verification failed');
-            }
-        } catch (error) {
-            statusElement.textContent = `❌ Error: ${error.message}`;
-            statusElement.className = 'status error';
-            verifyBtn.disabled = false;
-            codeInput.disabled = false;
-        }
-    });
-
-    function getUserIdFromURL() {
-        const urlParams = new URLSearchParams(window.location.search);
-        return urlParams.get('userId') || 'unknown';
+    function onScroll() {
+        if (!header) return;
+        header.classList.toggle('is-scrolled', window.scrollY > 8);
     }
+
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+
+    if (menuToggle) {
+        menuToggle.addEventListener('click', () => {
+            const nowOpen = !document.body.classList.contains('menu-open');
+            document.body.classList.toggle('menu-open');
+            menuToggle.setAttribute('aria-expanded', nowOpen ? 'true' : 'false');
+        });
+    }
+
+    if (nav) {
+        nav.querySelectorAll('a[href^="#"]').forEach((link) => {
+            link.addEventListener('click', () => {
+                document.body.classList.remove('menu-open');
+                if (menuToggle) menuToggle.setAttribute('aria-expanded', 'false');
+            });
+        });
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach((link) => {
+        link.addEventListener('click', (e) => {
+            const id = link.getAttribute('href');
+            if (!id || id === '#') return;
+            const target = document.querySelector(id);
+            if (target) {
+                e.preventDefault();
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        });
+    });
+
+    document.querySelectorAll('.faq-item').forEach((item) => {
+        const btn = item.querySelector('.faq-question');
+        const answer = item.querySelector('.faq-answer');
+        if (!btn || !answer) return;
+        btn.addEventListener('click', () => {
+            const expanded = btn.getAttribute('aria-expanded') === 'true';
+            btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+            if (expanded) {
+                answer.setAttribute('hidden', '');
+            } else {
+                answer.removeAttribute('hidden');
+            }
+        });
+    });
 });
